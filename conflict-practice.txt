@@ -1,0 +1,3 @@
+Welcome to Git Merge Conflict Practice
+This line will be modified by two users.
+
