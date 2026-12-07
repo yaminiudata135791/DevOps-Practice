@@ -1,3 +1,2 @@
 Welcome to Git Merge Conflict Practice
-This line will be modified by two users.
-
+This line is modified by both users and conflict is resolved.
